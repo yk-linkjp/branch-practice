@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>喫茶 すなばこ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="page">
+    <div class="phone">
+
+      <!-- ③ 右上固定ナビ（ページ内リンク） -->
+      <nav class="quick-nav" aria-label="ページ内ナビゲーション">
+        <a href="#greeting">ごあいさつ</a>
+        <a href="#menu">MENU</a>
+        <a href="#access">営業時間・アクセス</a>
+      </nav>
+
+      <!-- ヘッダー（店名） -->
+      <header class="site-title">
+        <h1>喫茶 すなばこ</h1>
+      </header>
+
+      <!-- ヒーロー -->
+      <section class="hero" aria-label="トップ画像">
+        <img class="hero-img" src="images/hero.jpg" alt="店内の雰囲気" />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <p class="hero-copy">変わらない味と、変わらない時間。</p>
+      </section>
+
+      <!-- ごあいさつ -->
+      <section class="card" id="greeting" aria-label="ごあいさつ">
+        <div class="section-title">
+          <span class="line"></span>
+          <h2>ごあいさつ</h2>
+          <span class="line"></span>
+        </div>
+
+        <div class="greeting">
+          <img class="owner-photo" src="images/owner.png" alt="店主の写真" />
+          <div class="greeting-text">
+            <p>
+              創業以来、一杯のコーヒーと、落ち着いた時間を変わらずお届けしてきました。<br />
+              日常のひと休みに、気軽にお立ち寄りください。
+            </p>
+            <p class="sign">店主　砂場</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- メニュー -->
+      <section class="card" id="menu" aria-label="メニュー">
+        <div class="section-title">
+          <span class="line"></span>
+          <h2 class="en">MENU</h2>
+          <span class="line"></span>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-item">
+            <img src="images/menu_coffee.jpg" alt="コーヒー" />
+            <h3>コーヒー</h3>
+            <p class="price">¥400</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images/menu_latte.jpg" alt="カフェラテ" />
+            <h3>カフェラテ</h3>
+            <p class="price">¥500</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images/menu_choco.jpg" alt="ホットチョコ" />
+            <h3>ホットチョコ</h3>
+            <p class="price">¥600</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images/menu_cake.jpg" alt="日替わりケーキ" />
+            <h3>日替わりケーキ</h3>
+            <p class="price">¥500</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images/menu_scone.jpg" alt="スコーン" />
+            <h3>スコーン</h3>
+            <p class="price">¥300</p>
+          </article>
+
+          <article class="menu-item">
+            <img src="images/menu_cookie.jpg" alt="クッキー" />
+            <h3>クッキー</h3>
+            <p class="price">¥300</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 営業時間・アクセス -->
+      <section class="card access" id="access" aria-label="営業時間とアクセス">
+        <div class="section-title">
+          <span class="line"></span>
+          <h2>営業時間・アクセス</h2>
+          <span class="line"></span>
+        </div>
+
+        <div class="access-grid">
+          <div class="access-list">
+  <div class="row">
+    <div>
+      <div class="label">営業時間</div>
+      <div class="value">08:00〜20:00</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div>
+      <div class="label">定休日</div>
+      <div class="value">木曜日</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div>
+      <div class="label">TEL</div>
+      <div class="value">00-0000-0000</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <div>
+      <div class="label">住所</div>
+      <div class="value">大阪府寝屋川市香里南之町33-22</div>
+    </div>
+  </div>
+</div>
+
+
+          <div class="map-card">
+            <div class="map-embed">
+              <iframe
+                title="喫茶 すなばこ の地図"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3276.8653471228554!2d135.62611957520969!3d34.7841649787308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60011d006abad85d%3A0xa1e423225a967122!2sSUNABACO%20NEYAGAWA!5e0!3m2!1sja!2sjp!4v1768479648962!5m2!1sja!2sjp"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <a class="btn" href="https://maps.app.goo.gl/DQKGKPCJeF2bhNeN8" target="_blank" rel="noopener">地図を見る</a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <small>© 喫茶 すなばこ</small>
+      </footer>
+
+    </div>
+  </main>
+  
+</body>
+</html>
+
